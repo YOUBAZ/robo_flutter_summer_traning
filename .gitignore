@@ -1,0 +1,16 @@
+# Dart and Flutter generated files
+.dart_tool/
+.packages
+build/
+coverage/
+pubspec_overrides.yaml
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Logs and temporary files
+*.log
+*.tmp
