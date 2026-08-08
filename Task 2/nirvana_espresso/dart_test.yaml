@@ -1,0 +1,7 @@
+# Golden screenshots are pixel comparisons and only reproduce on the machine /
+# Flutter version that generated them, so they are skipped by default.
+# Regenerate or check them with:
+#   flutter test --run-skipped --update-goldens test/golden_test.dart
+tags:
+  golden:
+    skip: "run with: flutter test --run-skipped --update-goldens test/golden_test.dart"
